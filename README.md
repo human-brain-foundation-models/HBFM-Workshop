@@ -1,35 +1,36 @@
-# BCOM: Modeling and Understanding Human Brain Computation at Scale
+# Toward Human Brain Foundation Models (HBFM): Modeling and Understanding Human Brain Computation at Scale
 
-This repository hosts the static website for **Modeling and Understanding Human Brain Computation at Scale**, a **CCN 2026 satellite event** at the Zuckerman Mind Brain Behavior Institute, Columbia University, NYC.
+This repository hosts the static website for **Toward Human Brain Foundation Models (HBFM): Modeling and Understanding Human Brain Computation at Scale**, a proposed **ICLR 2027 Workshop** in **San Francisco, California, USA** (April 29 or 30, 2027), building on our [CCN 2026 satellite event](https://kriegeskorte-lab.github.io/ccn-satellite-human-brain-foundation-model/).
 
-The event focuses on large-scale human brain encoding and decoding models, human brain foundation models, and how modern deep learning methods can support both theoretical neuroscience and practical applications.
+The workshop brings together researchers across machine learning, computational and cognitive neuroscience, neuroimaging (fMRI, EEG, MEG, and intracranial recordings), and neurotechnology to advance Human Brain Foundation Models (HBFMs) for both scientific understanding and translational applications.
 
 ## Website Content
 
-The homepage currently includes:
+The homepage (`index.html`) includes:
 
-- **Home**: event title, CCN 2026 satellite-event link, and venue.
-- **About**: motivation for modeling human brain computation at scale using fMRI, EEG, MEG, intracranial recordings, and multimodal deep learning.
-- **Satellite Event Schedule**: placeholder schedule area with local-time note.
-- **Speakers**: placeholder speaker cards.
-- **Organizers**: placeholder organizer cards.
-- **Attend**: attendance information for CCN 2026 attendees, expected participant count, venue, and registration steps.
+- **Home (`#hero`)**: workshop title, ICLR 2027 Workshop label, action buttons (`Call for Papers` and `Join Program Committee`), date (`April 29th or 30th, 2027`), and location (`San Francisco, California, USA`).
+- **About (`#intro`)**: overview of Human Brain Foundation Models and motivation building on the CCN 2026 satellite event.
+- **Speakers and Panelists (`#speaker`)**: 11 tentatively confirmed speakers and panelists arranged in a centered `4–3–4` grid.
+- **Event Schedule (`#schedule`)**: schedule section (to be announced).
+- **Call for Papers (`#submission`)**: auto-updating 5-milestone **Important Dates** timeline, **Topics of Interest**, and **Submission Guidelines** (Regular Papers up to 9 pages, Short Papers 3–5 pages, OpenReview peer review, non-archival policy, and ICLR 2027 LLM usage compliance).
+- **Organizers (`#organizer`)**: workshop organizer profiles and affiliations.
+- **Sponsors (`#sponsors`)**: sponsor logos and links.
+- **FAQ (`#faq`)**: foldable `<details>` / `<summary>` frequently asked questions and contact email link (`emai.html`).
 
 ## Project Structure
 
-- `index.html`: main homepage for the BrainComp satellite event.
-- `assets/css/style.css`: shared styling based on the Squadfree Bootstrap template.
-- `assets/js/main.js`: shared navigation, scrolling, animation, and plugin initialization.
-- `assets/vendor/`: vendored frontend dependencies such as Bootstrap, AOS, GLightbox, Swiper, Isotope, and icons.
-- `images/`: event images, favicons, placeholders, and other static assets.
-
-Template pages still present:
-
-- `portfolio-details.html`: upstream Squadfree sample page.
+- `index.html`: main homepage for the HBFM Workshop.
+- `emai.html`: standalone contact email page linked from the FAQ section.
+- `AGENTS.md`: repository guide and editing guidelines for coding agents.
+- `assets/css/style.css`: Squadfree-derived site CSS plus custom navbar, hero, card, timeline, and foldable FAQ styles.
+- `assets/js/main.js`: rAF-throttled passive scroll UI controller, smooth scrolling, mobile nav, AOS setup, and auto-updating submission timeline logic.
+- `assets/vendor/`: vendored frontend libraries (`index.html` loads only Bootstrap, Bootstrap Icons, and AOS).
+- `images/`: hero backgrounds, compressed speaker/organizer portraits, sponsor logos, and favicons (`images/favicon/`).
+- `portfolio-details.html`: upstream Squadfree template sample page (inactive).
 
 ## Local Preview
 
-This is a static site. You can preview it with:
+This is a static site with no build step or package manager required. To preview locally:
 
 ```sh
 python3 -m http.server 8000
@@ -41,10 +42,7 @@ Then open:
 http://localhost:8000/index.html
 ```
 
-No package installation or build step is required.
-
 ## Notes
 
-- Favicons are loaded from `images/favicon/`.
+- Favicons under `images/favicon/` are generated from `images/favicon/HBFM_blue_logo.png`.
 - The site is based on the BootstrapMade Squadfree template.
-- Speaker and organizer entries currently use placeholder names, affiliations, and portraits.
