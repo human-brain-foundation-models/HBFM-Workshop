@@ -179,8 +179,9 @@
   on('click', '.scrollto', function(e) {
     if (select(this.hash)) {
       e.preventDefault()
-      clickedNavbarlink = this
-      setActiveNavbarlink(clickedNavbarlink)
+      const matchingNavLink = navbarlinks.find((link) => link.hash === this.hash) || null
+      clickedNavbarlink = matchingNavLink
+      setActiveNavbarlink(matchingNavLink)
 
       let navbar = select('#navbar')
       if (navbar.classList.contains('navbar-mobile')) {
